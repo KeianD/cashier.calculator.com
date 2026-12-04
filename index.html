@@ -7,46 +7,78 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <div id="container">
     <div id="Admin">
-        <h1>Admin</h1>
-        <p>add a new product</p>
-        <input type="text" id="addproduct" placeholder="product name">
-        <button id="addProduct" type="button" name="button">Add Product</button>
-        <p>select a product then add price per unit</p>
+        <h1 class="header">Admin</h1>
+        <p id ="atext">add a new product</p>
 
+        <div id="pmake">
+        <input type="text" id="addproduct" placeholder="product name">
+        <button id="addProduct" class="button" type="button" name="button">Add Product</button>
+        </div>
+
+        <p id ="atext">select a product then add price per unit</p>
+
+        <div id = "pricing">
         <select id="products">
         </select>
-
         <input type="text" id="prdctAdmin" placeholder="product name">
-        <button id="addProduct" type="button" name="button">Add Product</button>
+        <button id="addPrice" class="button" type="button" name="button"> Price</button>
+        </div>
+
     </div>
       
     <div id= "Checkout">
-        <h1>Checkout</h1>
-        <button id="checkout" type="button" name="button">New Transaction</button>
+        <h1 class="header">Checkout</h1>
+        <button id="Transaction" class="button" type="button" name="button">New Transaction</button>
         <p>select a product then type the number of units</p>
-
-        <select id="productlist">  </select>
         
-        <p>unit:</p>
-        <input type="text" id="units">
-        <button id="add" type="button" name="button">add to cart</button>
-        <button class="cell" title="1">1</button>
-        <button class="cell" title="2">2</button>
-        <button class="cell" title="3">3</button>
-        <button class="cell" title="4">4</button>
-        <button class="cell" title="5">5</button>
-        <button class="cell" title="6">6</button>
-        <button class="cell" title="7">7</button>
-        <button class="cell" title="8">8</button>
-        <button class="cell" title="9">9</button>
-        <button class="cell" title="0">0</button>
-        <button id="purchase" type="button" name="button">purchase</button>
-    </div>
+        <p><select id="productlist">  </select> 
+        unit: <input type="text" id="units">
+        <button id="add" type="button" class="button" name="button">add to cart</button></p>
+
+        <div id="numpad">
+        <button class="button" title="1">1</button>
+        <button class="button" title="2">2</button>
+        <button class="button" title="3">3</button>
+        <button class="button" title="4">4</button>
+        <button class="button" title="5">5</button>
+        <button class="button" title="6">6</button>
+        <button class="button" title="7">7</button>
+        <button class="button" title="8">8</button>
+        <button class="button" title="9">9</button>
+        <button class="button" title="del">del</button>
+        <button class="button" title="0">0</button>
+        <button class="button" title=".">.</button>
+        </div>
+        <button id="purchase" type="button" class="button" name="button">pay</button>
+        </div>
 
     <div id= "Receipt">
-        <h1>Receipt</h1>
-        
+        <h1 class="header">Receipt</h1>
+
+        <table border="1" id="printedrecpt">
+            <tr>
+                <th></th>
+            </tr>
+            <tr>
+                <th>Product</th>
+                <th>$/Unit</th>
+                <th>Unit(s)</th>
+                <th>Price</th>
+            </tr>
+            <tr>
+                <td colspan="4">Total Price: </td>
+            </tr>
+            <tr>
+            <td colspan="4">Taxes: </td>
+            </tr>
+            <tr>
+                <td colspan="4">Amount Due: </td>
+            </tr>
+        </table>
+
+    </div>
     </div>
     <script src="script.js"></script>
 </body>
