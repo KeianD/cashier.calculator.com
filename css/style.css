@@ -3,6 +3,16 @@
     padding: 0;
 }
 
+#units{
+    width:40px;
+}
+
+#productlist{
+    margin-right:50px;
+}
+select{
+    width:8vw ;
+}
 p{
     padding:5px;
     margin:10px;
@@ -20,17 +30,20 @@ p{
     text-align: center;
 }
 
-.button {
+.button, .num-but, .del-but{
     background-color: rgb(175, 172, 172);
     border: solid black 2px;
     height: 30px;
     width: 45px; 
 }
-.button:active{
+.button:active, .num-but:active, .del-but:active{
     background-color:rgb(126, 126, 126);
 
 }
 
+input[type=text], select{
+height: 30px;
+}
 #numpad{
   display: block;
   margin-left: 13.5vw;
