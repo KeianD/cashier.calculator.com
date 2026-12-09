@@ -3,6 +3,7 @@
     padding: 0;
 }
 
+
 #units{
     width:40px;
 }
@@ -41,7 +42,7 @@ p{
 
 }
 
-input[type=text], select{
+input[type=text], select, input[type=number]{
 height: 30px;
 }
 #numpad{
@@ -67,7 +68,7 @@ height: 30px;
     width: 32vw;
 }
 
-#addProduct, #addPrice{
+#create, #addPrice{
     margin-right:5px;
      width:100px;
 }
@@ -113,5 +114,6 @@ height: 30px;
  margin-top: 40px; 
  background-color: white;
  border-color: black;
- margin-left: 8vw;
+ margin-left: 4vw;
+ /* display: none; */
 }

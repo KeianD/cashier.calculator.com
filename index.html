@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>cashier calculator</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -13,8 +13,8 @@
         <p id ="atext">add a new product</p>
 
         <div id="pmake">
-        <input type="text" id="addproduct" placeholder="product name">
-        <button id="addProduct" class="button" type="button" name="button" onclick="">Add Product</button>
+        <input type="text" id="createproduct" placeholder="product name">
+        <button id="create" class="button" type="button" name="button" onclick="addProduct()">Add Product</button>
         </div>
 
         <p id ="atext">select a product then add price per unit</p>
@@ -22,20 +22,20 @@
         <div id = "pricing">
         <select id="products">
         </select>
-        <input type="text" id="prdctAdmin" placeholder="price">
-        <button id="addPrice" class="button" type="button" name="button"> Price</button>
+        <input type="number" step="any" inputmode="decimal" min="0" id="prdct$" placeholder="price">
+        <button id="addPrice" class="button" type="button" name="button" onclick="addPrice()"> Price</button>
         </div>
 
     </div>
       
     <div id= "Checkout">
         <h1 class="header">Checkout</h1>
-        <button id="Transaction" class="button" type="button" name="button">New Transaction</button>
+        <button id="Transaction" class="button" type="button" name="button" onclick="newpurchase()">New Transaction</button>
         <p>select a product then type the number of units</p>
         
         <p><select id="productlist">  </select> 
-        unit: <input type="text" id="units">
-        <button id="add" type="button" class="button" name="button">add to cart</button></p>
+        unit: <input type="number" step="any" inputmode="decimal" min="0" max="9" readonly plaecholder="" id="units" readonly plaecholder="">
+        <button id="add" type="button" class="button" name="button" onclick="addToCart()">add to cart</button></p>
 
         <div id="numpad">
         <button class="num-but" title="1" >1</button>
@@ -47,9 +47,6 @@
         <button class="num-but" title="7">7</button>
         <button class="num-but" title="8">8</button>
         <button class="num-but" title="9">9</button>
-        <button class="del-but" title="del">del</button>
-        <button class="num-but" title="0">0</button>
-        <button class="num-but" title=".">.</button>
         </div>
         <button id="purchase" type="button" class="button" name="button">pay</button>
         </div>
@@ -58,8 +55,9 @@
         <h1 class="header">Receipt</h1>
 
         <table border="1" id="printedrecpt">
+            <thead>
             <tr>
-                <th></th>
+               <th colspan="4"><span id="datenow">na 00, 0000</span><br><span id="timenow"> 00:00 </span></th>
             </tr>
             <tr>
                 <th>Product</th>
@@ -67,18 +65,20 @@
                 <th>Unit(s)</th>
                 <th>Price</th>
             </tr>
+            <thead>
+                <tbody>
+                </tbody>
             <tr>
-                <td colspan="4">Total Price: </td>
+                <td colspan="4">Total Price: $<span id="subtotal">0.00</span></td>
             </tr>
             <tr>
-            <td colspan="4">Taxes: </td>
+            <td colspan="4">Taxes: $<span id="tax">0.00</span></td>
             </tr>
             <tr>
-                <td colspan="4">Amount Due: </td>
+                <td colspan="4">Amount Due: $<span id="grandtotal">0.00</span></td>
             </tr>
         </table>
 
-    </div>
     </div>
     <script src="script.js"></script>
 </body>
